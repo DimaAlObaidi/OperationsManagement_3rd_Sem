@@ -7,3 +7,8 @@ logs/
 checkpoints/
 .venv/
 .env
+.Trash-1001/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
